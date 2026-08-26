@@ -1,0 +1,6 @@
+{
+  "name": "Pac Arcade",
+  "description": "A feature-packed Pac-Man arcade game featuring multiple difficulty levels, distinctive ghost AI personalities, dynamic power-ups, smooth gesture and D-pad controls, and high-score leaderboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
